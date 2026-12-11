@@ -65,6 +65,6 @@ The modernization introduced a consistent board representation and simplified bo
 
 ## Assets and licensing
 
-The academic coauthors authorized publication with team credits. The repository has no project-wide license.
+This is a academic project. The repository has no project-wide license.
 
-Version 1.0 includes original graphics and sound effects created for this version. The background track is “Magic Puzzle In-Game 1” by MintoDog, dedicated under CC0 1.0. See [ASSET_CREDITS.md](ASSET_CREDITS.md) for the inventory and source details.
+Version 1.0 includes original graphics and sound effects created for this version. The background track is “Magic Puzzle In-Game 1” by MintoDog, dedicated under CC0 1.0.
