@@ -13,7 +13,7 @@ BattleTablets began as a team assignment for the Fundamentals of Programming (FU
 
 ## Setup and launch
 
-The automated checks were verified on Windows with Python 3.13.17, Pygame 2.6.1, and pytest 9.2.0. Run these commands in PowerShell from the project directory. The game uses a graphical desktop and initializes audio at launch.
+The game was verified on Windows with Python 3.13.17 and Pygame 2.6.1. Run these commands in PowerShell from the project directory. The game uses a graphical desktop and initializes audio at launch.
 
 ```powershell
 python -m venv .venv
@@ -21,22 +21,10 @@ python -m venv .venv
 .\.venv\Scripts\python.exe index.py
 ```
 
-## Running the tests
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.\.venv\Scripts\python.exe -m pytest -p no:cacheprovider
-```
-
-The 75 automated cases cover board operations and scoring, combat color combinations and directions, hand generation and compaction, monster state consistency, and screen navigation. Rule tests exercise the game logic directly. Regression tests also check that importing the game leaves Pygame uninitialized, that navigation forwards winner and draw results correctly, and that repeated screen transitions keep the call stack at a constant depth.
-
-The navigation tests use screen substitutes. Full matches, real mouse events, rendering, and audio playback are outside the automated suite. Potential follow-up work includes integration tests for those interactions and separating more input and rendering code from the match rules.
-
 ## Technologies
 
 - Python
 - Pygame
-- pytest
 - Git
 
 ## Project structure
@@ -46,9 +34,8 @@ The navigation tests use screen substitutes. Full matches, real mouse events, re
 | `index.py` | Pygame initialization, screen controller, and interactive game loops |
 | `lib/classes.py` | Monsters and graphical objects, including sprite sheets and the bitmap font |
 | `lib/external_functions.py` | Board, combat, and hand operations |
-| `tests/` | pytest rule, regression, and navigation tests |
 | `sprites/`, `music/`, `sfx/` | Graphics, background music, and sound effects |
-| `requirements.txt`, `requirements-dev.txt` | Runtime and development dependencies |
+| `requirements.txt` | Runtime dependencies |
 
 ## Modernization
 
