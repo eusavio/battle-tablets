@@ -1,19 +1,21 @@
 # BattleTablets
 
-BattleTablets is a local, two-player strategy game built with Python and Pygame. Players share a computer and take turns placing monsters on a 3×3 board. The goal is to finish the match with more monsters on the board than the other player.
+Português (Brasil) | [English](README.en.md)
 
-BattleTablets began as a team assignment for the Fundamentals of Programming (FUP) course in the Computer Science undergraduate program at the Federal University of Ceará (UFC). Sávio Moreira later modernized the project as part of his software development portfolio.
+BattleTablets é um jogo de estratégia local para dois jogadores, desenvolvido com Python e Pygame. Os jogadores compartilham um computador e se alternam para posicionar monstros em um tabuleiro de 3×3 casas. O objetivo é terminar a partida com mais monstros no tabuleiro que o adversário.
 
-## How to play
+BattleTablets surgiu como um trabalho em equipe da disciplina de Fundamentos de Programação (FUP) do curso de graduação em Ciência da Computação da Universidade Federal do Ceará (UFC). Mais tarde, Sávio Moreira modernizou o projeto como parte de seu portfólio de desenvolvimento de software.
 
-- Use the mouse to select a monster from your hand and place it on an empty square. Each player starts with a randomized hand of nine monsters, with up to two copies of each monster.
-- A newly placed monster can fight adjacent opponents. Combat compares the colors on the facing sides. The advantages form a cycle in which color 1 beats color 2, color 2 beats color 3, and color 3 beats color 1. A decisive comparison removes the losing monster. Equal colors or a side with no combat color leave both monsters in place.
-- The match ends when the board is full or either player's hand is empty. The player with more monsters on the board wins. Equal scores produce a draw. Confirm the result to see the victory or draw screen.
-- Use the title screen controls to toggle music and sound effects independently. The back arrow during a match returns to the title screen. The exit button on the result screen returns to the title screen.
+## Como jogar
 
-## Setup and launch
+- Use o mouse para selecionar um monstro da sua mão e colocá-lo em uma casa vazia. Cada jogador começa com uma mão de nove monstros sorteados, com até duas cópias de cada monstro.
+- Um monstro recém-posicionado pode combater monstros adversários em casas adjacentes. O combate compara as cores dos lados que se enfrentam. As vantagens formam um ciclo em que a cor 1 vence a cor 2, a cor 2 vence a cor 3 e a cor 3 vence a cor 1. Quando a comparação define um vencedor, o monstro derrotado é removido. Se as cores forem iguais ou se um dos lados não tiver cor de combate, ambos os monstros permanecem no tabuleiro.
+- A partida termina quando o tabuleiro está cheio ou quando um dos jogadores fica sem monstros na mão. Vence quem tiver mais monstros no tabuleiro. Se as pontuações forem iguais, a partida termina empatada. Confirme o resultado para ver a tela de vitória ou de empate.
+- Use os controles da tela inicial para ativar ou desativar a música e os efeitos sonoros de forma independente. Durante a partida, a seta de voltar leva à tela inicial. O botão de sair da tela de resultado também leva à tela inicial.
 
-The game was verified on Windows with Python 3.13.17 and Pygame 2.6.1. Run these commands in PowerShell from the project directory. The game uses a graphical desktop and initializes audio at launch.
+## Instalação e execução
+
+O funcionamento do jogo foi verificado no Windows com Python 3.13.17 e Pygame 2.6.1. Execute os comandos a seguir no PowerShell, a partir do diretório do projeto. O jogo usa um ambiente gráfico e inicializa o áudio durante a execução inicial.
 
 ```powershell
 python -m venv .venv
@@ -21,37 +23,37 @@ python -m venv .venv
 .\.venv\Scripts\python.exe index.py
 ```
 
-## Technologies
+## Tecnologias
 
 - Python
 - Pygame
 - Git
 
-## Project structure
+## Estrutura do projeto
 
-| Path | Purpose |
+| Caminho | Finalidade |
 |---|---|
-| `index.py` | Pygame initialization, screen controller, and interactive game loops |
-| `lib/classes.py` | Monsters and graphical objects, including sprite sheets and the bitmap font |
-| `lib/external_functions.py` | Board, combat, and hand operations |
-| `sprites/`, `music/`, `sfx/` | Graphics, background music, and sound effects |
-| `requirements.txt` | Runtime dependencies |
+| `index.py` | Inicialização do Pygame, controlador de telas e loops interativos do jogo |
+| `lib/classes.py` | Monstros e objetos gráficos, incluindo folhas de sprites e a fonte bitmap |
+| `lib/external_functions.py` | Operações de tabuleiro, combate e mão |
+| `sprites/`, `music/`, `sfx/` | Recursos gráficos, música de fundo e efeitos sonoros |
+| `requirements.txt` | Dependências de execução |
 
-## Modernization
+## Modernização
 
-The modernization introduced a consistent board representation and simplified board, combat, and hand operations. It also synchronized monster colors and sprite frames with the monster ID, applied a 60 FPS cap in each screen loop, moved initialization behind the script entry point, and routed screen changes through a central controller. Version 1.0 replaces the original graphics and audio with new pixel art, a new bitmap font, synthesized sound effects, and a CC0 music track. The game rules and controls are unchanged.
+A modernização introduziu uma representação consistente do tabuleiro e simplificou as operações de tabuleiro, combate e mão. Também sincronizou as cores e os quadros de animação dos monstros com seus IDs, limitou cada loop de tela a 60 FPS, passou a executar a inicialização apenas pelo ponto de entrada do script e centralizou as transições de tela em um controlador. A versão 1.0 substitui os gráficos e o áudio originais por novos recursos em pixel art, uma nova fonte bitmap, efeitos sonoros sintetizados e uma faixa musical sob CC0. As regras e os controles do jogo continuam os mesmos.
 
-## Original authors and contributions
+## Autores e contribuições originais
 
-| Author | Original contribution |
+| Autor | Contribuição original |
 |---|---|
-| Daniel de Sousa | Combat logic |
-| Sávio Moreira | Board management and operations |
-| Leonardo Lopes | Player hand management |
-| Alfredo Zacarias | Object-oriented programming and graphical objects |
+| Daniel de Sousa | Lógica de combate |
+| Sávio Moreira | Gerenciamento e operações do tabuleiro |
+| Leonardo Lopes | Gerenciamento das mãos dos jogadores |
+| Alfredo Zacarias | Programação orientada a objetos e objetos gráficos |
 
-## Assets and licensing
+## Recursos e licenciamento
 
-This is a academic project. The repository has no project-wide license.
+Este é um projeto acadêmico. O repositório não possui uma licença geral para o projeto.
 
-Version 1.0 includes original graphics and sound effects created for this version. The background track is “Magic Puzzle In-Game 1” by MintoDog, dedicated under CC0 1.0.
+A versão 1.0 inclui recursos gráficos e efeitos sonoros originais, criados para essa versão. A música de fundo é “Magic Puzzle In-Game 1”, de MintoDog, disponibilizada sob CC0 1.0.
